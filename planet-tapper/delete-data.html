@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planet Tapper: Delete Your Data</title>
+<meta name="description" content="How to delete your Planet Tapper game data and cloud backup, in the app or by email.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p><a href="../index.html">Studio Kot</a></p>
+<h1>Planet Tapper: Delete Your Data</h1>
+<p class="meta">Effective date: December 11, 2026 &middot; App: Planet Tapper (Android), developer: Studio Kot</p>
+
+<p>You can delete your Planet Tapper data at any time, in the game or by email.
+The game has no login with a name, email or password: your save is identified only by
+a random <strong>backup code</strong> and an anonymous account the game creates for you.</p>
+
+<h2>1. Delete in the game (fastest)</h2>
+<ol>
+  <li>Open Planet Tapper and make sure your phone is online.</li>
+  <li>Tap the <strong>menu button</strong> at the top right to open <em>Settings</em>.</li>
+  <li>Scroll to the Privacy part at the bottom of Settings and tap <strong>Delete all my data</strong>.</li>
+  <li>Tap it a second time to confirm.</li>
+</ol>
+<p>This deletes everything in section 3 at once. If the phone is offline, nothing is deleted and the
+game asks you to try again online, so your cloud backup is never left behind.</p>
+
+<h2>2. Ask us to delete it (without the app)</h2>
+<p>If you no longer have the game installed, email
+<a href="mailto:studiokotdev@gmail.com?subject=Planet%20Tapper%20data%20deletion">studiokotdev@gmail.com</a>
+with the subject <em>Planet Tapper data deletion</em> and include your <strong>backup code</strong>
+(shown in the game under <em>Settings &rarr; Cloud save</em>; it starts with <span class="token">WT</span>).
+Do not send anything else; we do not need your name or any other details.</p>
+<ul>
+  <li>We delete the cloud backup stored under that code and confirm by email
+      <strong>within 30 days</strong>.</li>
+  <li>Your backup code is the only thing that links a backup to you. We do not store a name, email,
+      phone number or device ID with it, so <strong>without the code we cannot find your backup</strong>.</li>
+  <li>The anonymous account ID is stored separately by Firebase and is not linked to your backup code
+      in any record we can see, so we cannot look it up from the code. It holds no game data and no
+      personal details. To remove it too, use the in-game delete (section 1) while the game is installed.</li>
+</ul>
+
+<h2>3. What is deleted</h2>
+<table>
+  <tr><th>Data</th><th>Where</th><th>In the game</th><th>By email</th></tr>
+  <tr><td>Your cloud backup (game progress, settings, time of the last backup, highest world reached)</td>
+      <td>Google Cloud Firestore</td><td>Deleted immediately</td><td>Deleted within 30 days</td></tr>
+  <tr><td>Your anonymous Firebase account (a random user ID, no name or email)</td>
+      <td>Firebase Authentication</td><td>Deleted immediately</td><td>See section 2</td></tr>
+  <tr><td>Everything stored on the phone: progress, items, stats, settings, your backup code and sign-in tokens,
+      and your saved ad-consent choice</td>
+      <td>The app's private storage</td><td>Wiped immediately; the game restarts from the beginning with a new backup code</td>
+      <td>Uninstalling the game removes it</td></tr>
+</table>
+
+<h2>4. What may be kept, and for how long</h2>
+<ul>
+  <li><strong>Google's backups and logs:</strong> after deletion, Google may keep copies in its internal
+      backup and log systems for a limited time before they are overwritten, as described in
+      <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>.
+      We do not keep our own copies of cloud backups.</li>
+  <li><strong>Ad data (Google AdMob):</strong> data the Google Mobile Ads SDK collects to show and measure
+      ads (such as the advertising ID, IP address and ad interactions) is held by Google, not by us, and is
+      kept and deleted under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+      (see also <a href="https://policies.google.com/technologies/retention">How Google retains data</a>).
+      You can reset or delete your advertising ID in your phone's settings
+      (Android: <em>Settings &rarr; Privacy &rarr; Ads</em>, or <em>Google &rarr; Ads</em>).</li>
+  <li><strong>Google Play:</strong> your Google account's install history is kept by Google under
+      Google's own policy.</li>
+  <li><strong>Your emails to us:</strong> we keep a deletion request email only as long as needed to
+      handle it and show that we did, and no longer than 12 months.</li>
+</ul>
+
+<h2>5. Questions</h2>
+<p>See the full <a href="privacy.html">Planet Tapper privacy policy</a>, or email
+<a href="mailto:studiokotdev@gmail.com">studiokotdev@gmail.com</a>.</p>
+
+<footer><a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of use</a> &middot; <a href="../index.html">Studio Kot</a></footer>
+</main>
+</body>
+</html>
