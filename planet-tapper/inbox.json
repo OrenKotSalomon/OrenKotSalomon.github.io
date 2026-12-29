@@ -1,1 +1,5 @@
-{"format": 1, "mails": []}
+{"format": 1, "mails": [
+  {"id": "thanks-testers", "title": "Thank you, testers!",
+   "text": "You helped us get Planet Tapper ready. Here is a gift from Studio Kot.",
+   "crystals": 100, "until": "2027-01-04", "min_code": 115}
+]}
