@@ -11,7 +11,7 @@
 <main>
 <p><a href="../index.html">Studio Kot</a></p>
 <h1>Planet Tapper: Delete Your Data</h1>
-<p class="meta">Effective date: December 11, 2026 &middot; App: Planet Tapper (Android), developer: Studio Kot</p>
+<p class="meta">Effective date: DRAFT, set on the day this is published &middot; App: Planet Tapper (Android), developer: Studio Kot</p>
 
 <p>You can delete your Planet Tapper data at any time, in the game or by email.
 The game has no login with a name, email or password: your save is identified only by
@@ -24,7 +24,7 @@ a random <strong>backup code</strong> and an anonymous account the game creates 
   <li>Scroll to the Privacy part at the bottom of Settings and tap <strong>Delete all my data</strong>.</li>
   <li>Tap it a second time to confirm.</li>
 </ol>
-<p>This deletes everything in section 3 at once. If the phone is offline, nothing is deleted and the
+<p>This does everything in section 3 at once. If the phone is offline, nothing is deleted and the
 game asks you to try again online, so your cloud backup is never left behind.</p>
 
 <h2>2. Ask us to delete it (without the app)</h2>
@@ -50,6 +50,9 @@ Do not send anything else; we do not need your name or any other details.</p>
       <td>Google Cloud Firestore</td><td>Deleted immediately</td><td>Deleted within 30 days</td></tr>
   <tr><td>Your anonymous Firebase account (a random user ID, no name or email)</td>
       <td>Firebase Authentication</td><td>Deleted immediately</td><td>See section 2</td></tr>
+  <tr><td>Game statistics (simple events such as "world started", under a random app ID; not in Europe)</td>
+      <td>Google Analytics</td><td>The game gets a new random app ID, so earlier events are no longer linked to the game on
+      your phone</td><td>We cannot find them: they hold no backup code, name or email</td></tr>
   <tr><td>Everything stored on the phone: progress, items, stats, settings, your backup code and sign-in tokens,
       and your saved ad-consent choice</td>
       <td>The app's private storage</td><td>Wiped immediately; the game restarts from the beginning with a new backup code</td>
@@ -68,6 +71,8 @@ Do not send anything else; we do not need your name or any other details.</p>
       (see also <a href="https://policies.google.com/technologies/retention">How Google retains data</a>).
       You can reset or delete your advertising ID in your phone's settings
       (Android: <em>Settings &rarr; Privacy &rarr; Ads</em>, or <em>Google &rarr; Ads</em>).</li>
+  <li><strong>Game statistics (Google Analytics):</strong> events sent before the deletion stay with Google under the old
+      random app ID until the time set in our Analytics account is over; then Google deletes them.</li>
   <li><strong>Google Play:</strong> your Google account's install history is kept by Google under
       Google's own policy.</li>
   <li><strong>Your emails to us:</strong> we keep a deletion request email only as long as needed to
